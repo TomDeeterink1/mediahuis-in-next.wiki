@@ -16,3 +16,14 @@ Ik zou next.js niet zo snel gebruiken, het is een extra laag over react heen en 
 * Doordat je doorbouwd op react, leer je beiden.
 * client side rendering is heel makkelijk.
 * het heeft een grote community.
+
+## Is mijn standpunt inhoudelijk correct?
+Ja, ik heb hier zelf onderzoek voor gedaan, en mijn standpunt is ook gebasseerd op mijn eigen ervaring.
+
+## Is mijn standpunt uitgewerkt?
+
+Ja, er zijn zowel voor als tegenargumenten.
+
+## Ondersteund het elkaar?
+
+Ja, de argumenten werken op elkaar in.
